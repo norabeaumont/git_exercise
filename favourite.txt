@@ -9,3 +9,7 @@ Movies:
 - Titanic
 - Avatar
 
+Beauty:
+- Laneige Hot Cocoa Lip Mask
+- TBS Hemp Hand Cream
+- Peony and Blush perfume
